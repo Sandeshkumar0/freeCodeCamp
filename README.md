@@ -1,8 +1,12 @@
+> **Repository context:** this is a fork of [freeCodeCamp/freeCodeCamp](https://github.com/freeCodeCamp/freeCodeCamp). Original authorship, project documentation and applicable licensing remain with the upstream project.
+
 [![freeCodeCamp Social Banner](https://cdn.freecodecamp.org/platform/universal/fcc_banner_new.png)](https://www.freecodecamp.org/)
 
 [![first-timers-only Friendly](https://img.shields.io/badge/first--timers--only-friendly-blue.svg)](https://www.firsttimersonly.com/)
 [![Discord](https://img.shields.io/discord/692816967895220344?logo=discord&label=Discord&color=5865F2)](https://discord.gg/PRyKn3Vbay)
 [![LFX Active Contributors](https://insights.linuxfoundation.org/api/badge/active-contributors?project=freecodecamp&repos=https://github.com/freeCodeCamp/freeCodeCamp)](https://insights.linuxfoundation.org/project/freecodecamp/repository/freecodecamp-freecodecamp)
+
+[Open the freeCodeCamp learning platform](https://www.freecodecamp.org/learn/) · [Read the contributor guide](https://contribute.freecodecamp.org/)
 
 ## freeCodeCamp.org's open-source codebase and curriculum
 
